@@ -21,4 +21,4 @@ jobs:
     - name: Lint
       run: tox -vve lint
     - name: Unit Tests
-      run: tox -vve unit
+      run: tox -vve unit,unit-ops

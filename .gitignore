@@ -1,8 +1,9 @@
 *~
-build/*
-.tox/*
-.stestr/*
+*/build/
+.tox/
+.stestr/
 __pycache__
 .unit-state.db
 .coverage
 htmlcov/
+*.egg-info/
